@@ -3,7 +3,7 @@
 
 pkgname=crossover-extras
 pkgver=1.0
-pkgrel=2
+pkgrel=3
 pkgdesc="The package install all libraries (except AUR) listed as optional dependencies for CrossOver Linux.
 Use this package if you want a convenient installation of packages which may or may not be needed by a Windows application. [Meta]"
 arch=('x86_64')
