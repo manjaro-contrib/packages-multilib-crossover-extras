@@ -3,33 +3,45 @@
 
 pkgname=crossover-extras
 pkgver=1.0
-pkgrel=4
-pkgdesc="The package install all libraries (except AUR) listed as optional dependencies for CrossOver Linux.
-Use this package if you want a convenient installation of packages which may or may not be needed by a Windows application. [Meta]"
+pkgrel=5
+pkgdesc="Meta package to install all optional dependencies for CrossOver Linux."
 arch=('x86_64')
 license=('MIT')
-
 depends=(
     'crossover'
-    'lib32-alsa-lib'
     'lib32-fontconfig'
+    'lib32-gcc-libs'
+    'lib32-glu'
+    'lib32-gmp'
     'lib32-gnutls'
-    'lib32-gstreamer'
     'lib32-gst-plugins-base'
+    'lib32-gst-plugins-good'
+    'lib32-gstreamer'
+    'lib32-krb5'
+    'lib32-lcms2'
     'lib32-libcups'
     'lib32-libdbus'
     'lib32-libldap'
-    'lib32-libpulse'
+    'lib32-libtiff'
+    'lib32-libusb'
     'lib32-libxcomposite'
+    'lib32-libxcursor'
+    'lib32-libxfixes'
+    'lib32-libxi'
     'lib32-libxinerama'
     'lib32-libxml2'
     'lib32-libxslt'
     'lib32-libxxf86vm'
-    'lib32-libxxf86dga'
     'lib32-mpg123'
-    'lib32-nss-mdns'
+    'lib32-ocl-icd'
     'lib32-openal'
     'lib32-openssl'
+    'lib32-pcsclite'
+    'lib32-systemd'
     'lib32-v4l-utils'
+    'lib32-vulkan-icd-loader'
+    'lib32-wayland'
+    'libxcrypt-compat'
+    'polkit'
     'unzip'
 )
