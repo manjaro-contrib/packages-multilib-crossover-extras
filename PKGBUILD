@@ -3,9 +3,9 @@
 
 pkgname=crossover-extras
 pkgver=1.0
-pkgrel=5
+pkgrel=6
 pkgdesc="Meta package to install all optional dependencies for CrossOver Linux."
-arch=('x86_64')
+arch=('any')
 license=('MIT')
 depends=(
     'crossover'
@@ -14,9 +14,6 @@ depends=(
     'lib32-glu'
     'lib32-gmp'
     'lib32-gnutls'
-    'lib32-gst-plugins-base'
-    'lib32-gst-plugins-good'
-    'lib32-gstreamer'
     'lib32-krb5'
     'lib32-lcms2'
     'lib32-libcups'
