@@ -1,5 +1,6 @@
-# Maintainer: FH <fhatmanjaroorg>
-# Maintainer: Bernhard Landauer <bernhard@manjaro.org>
+# Maintainer: Mark Wagie <mark at manjaro dot org>
+# Contributor: Bernhard Landauer <bernhard@manjaro.org>
+# Contributor: FH <fhatmanjaroorg>
 
 pkgname=crossover-extras
 pkgver=1.0
